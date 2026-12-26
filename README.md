@@ -1,1 +1,2 @@
 # BraveImageDownloader
+Download images.
